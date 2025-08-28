@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100vh;
+  font-size: 17px;
+  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #d1e1e3;
+  background: linear-gradient(45deg, #316840, #0c3446);
+}
+
+.header {
+  padding: 18px 0;
+  text-align: center;
+}
+
+.task {
+  background: rgb(194, 231, 206);
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  color: #255358;
+  box-shadow: 0 2px 6px rgba(139, 124, 124, 0.1);
+}
+    
+.result {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #02153e;
+  text-align: center;
+}
+
+.footer {
+  padding: 18px 0;
+  text-align: center;
+}
