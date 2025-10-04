@@ -3,15 +3,60 @@
     padding: 0;
 }
 
-html, body {
-    min-height: 100vh;
-    font-size: 17px;
-    margin: 0;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    color: #edf6f7;
-    background: linear-gradient(45deg, #7d8e94, #0c3446);
+$bg-color: #a253f0;
+$text-color: #3d246c;
+$card-bg: #e0c3fc;
+$card-border: #a26ddc;
+$btn-bg: #9d4edd;
+$btn-hover: #7b2cbf;
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: $bg-color;
+  color: $text-color;
+  width: 600px;
+  margin: 0 auto;
+  padding: 20px;
 }
 
-.header {
-    padding: 18px 0;
+h1 {
+  text-align: center;
+  color: #fff;
+}
+
+.task {
+  background: $card-bg;
+  border: 2px solid $card-border;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 15px 0;
+  box-shadow: 2px 2px 8px rgba(90, 24, 154, 0.3);
+
+  h2 {
+    margin-top: 0;
+    color: #4a148c;
+  }
+
+  .result {
+    background: #f096e0;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 10px;
+    color: #000;
+  }
+}
+
+button {
+  background: $btn-bg;
+  text-align: center;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+
+  &:hover {
+    background: $btn-hover;
+  }
 }

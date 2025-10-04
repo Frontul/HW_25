@@ -1,40 +1,45 @@
-'use strict';
-    
-    
-    // 1. Привітання
-    let name = prompt("Введіть ваше ім'я:");
-    alert("Привіт, " + name + "!");
-    document.getElementById("greet").innerText = "Привіт, "+ name + "!";
+    let outputMin = "";
+    let outputNorm = "";
+    let outputMax = "";
 
-    // 2. Вік
-    const CURRENT_YEAR = 2025;
-    let birthYear = prompt("Введіть ваш рік народження:");
-    let age = CURRENT_YEAR - birthYear;
-    alert("Ваш вік: " + age);
-    document.getElementById("age").innerText = "Ваш вік: " + age;
+    // Мінімум
+    let sum = (0.1 * 10 + 0.2 * 10) / 10;
+    outputMin += "0.1 + 0.2 = " + sum + "<br>";
 
-    // 3. Периметр квадрата
-    let side = prompt("Введіть довжину сторони квадрата:");
-    let perimeter = side * 4;
-    alert("Периметр квадрата: " + perimeter);
-    document.getElementById("perimeter").innerText = perimeter;
+    let str = "1";
+    let num = 2;
+    let result = Number(str) + num;
+    outputMin += '"1" + 2 = ' + result + "<br>";
 
-    // 4. Площа кола
-    let radius = prompt("Введіть радіус кола:");
-    let circleArea = Math.PI * Math.pow(radius, 2);
-    alert("Площа кола: " + circleArea.toFixed(2));
-    document.getElementById("circle").innerText = circleArea.toFixed(2);
+    let flashSizeGb = prompt("Вкажіть обсяг флешки в ГБ:");
+    let flashSizeMb = flashSizeGb * 1024;
+    let fileSize = 820;
+    let filesCount = Math.floor(flashSizeMb / fileSize);
+    outputMin += "Файлів на флешці: " + filesCount + "<br>";
+    document.getElementById("min").innerHTML = outputMin;
 
-    // 5. Швидкість
-    let distance = prompt("Введіть відстань між містами (км):");
-    let time = prompt("За скільки годин хочете дістатися?");
-    let speed = distance / time;
-    alert("Необхідна швидкість: " + speed.toFixed(2) + " км/год");
-    document.getElementById("speed").innerText = speed.toFixed(2) + " км/год";
+    // Норма
+    let money = prompt("Вкажіть суму грошей у гаманці:");
+    let price = prompt("Вкажіть ціну шоколадки:");
+    let chocolates = Math.floor(money / price);
+    let change = money % price;
+    outputNorm += "Шоколадок можна купити: " + chocolates + "<br>";
+    outputNorm += "Здача: " + change + "<br>";
 
-    // 6. Конвертор валют
-    const USD_TO_EUR = 0.92;
-    let dollars = prompt("Введіть суму в доларах:");
-    let euros = dollars * USD_TO_EUR;
-    alert(dollars + " USD = " + euros.toFixed(2) + " EUR");
-    document.getElementById("currency").innerText = euros.toFixed(2) + " EUR";
+    let number = prompt("Введіть тризначне число:");
+    let reversed = number % 10 * 100 + Math.floor(number / 10) % 10 * 10 + Math.floor(number / 100);
+    outputNorm += "Число задом наперед: " + reversed + "<br>";
+    document.getElementById("norm").innerHTML = outputNorm;
+
+    // Максимум
+    let deposit = prompt("Введіть суму вкладу в грн:");
+    const rate = 0.05;
+    let months = 2;
+    let interest = deposit * rate * (months / 12);
+    outputMax += "Нараховані відсотки: " + interest.toFixed(2) + "<br>";
+
+    outputMax += "2 && 0 && 3 = " + (2 && 0 && 3) + "<br>";
+    outputMax += "2 || 0 || 3 = " + (2 || 0 || 3) + "<br>";
+    outputMax += "2 && 0 || 3 = " + (2 && 0 || 3) + "<br>";
+
+    document.getElementById("max").innerHTML = outputMax;
